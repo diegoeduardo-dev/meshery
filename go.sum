@@ -555,8 +555,8 @@ github.com/keybase/go-keychain v0.0.1 h1:way+bWYa6lDppZoZcgMbYsvC7GxljxrskdNInRt
 github.com/keybase/go-keychain v0.0.1/go.mod h1:PdEILRW3i9D8JcdM+FmY6RwkHGnhHxXwkPPMeUgOK1k=
 github.com/kisielk/errcheck v1.5.0/go.mod h1:pFxgyoBC7bSaBwPgfKdkLd5X25qrDl4LWUI2bnpBCr8=
 github.com/kisielk/gotool v1.0.0/go.mod h1:XhKaO+MFFWcvkIS/tQcRk01m1F5IRFswLeQ+oQHNcck=
-github.com/klauspost/compress v1.18.5 h1:/h1gH5Ce+VWNLSWqPzOVn6XBO+vJbCNGvjoaGBFW2IE=
-github.com/klauspost/compress v1.18.5/go.mod h1:cwPg85FWrGar70rWktvGQj8/hthj3wpl0PGDogxkrSQ=
+github.com/klauspost/compress v1.20.2 h1:v5tiZvm1KGLyg5d5oXdXe3lsSPrbEUiKoXGia//I7Qo=
+github.com/klauspost/compress v1.20.2/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/klauspost/cpuid/v2 v2.3.0 h1:S4CRMLnYUhGeDFDqkGriYKdfoFlDnMtqTiI/sFzhA9Y=
 github.com/klauspost/cpuid/v2 v2.3.0/go.mod h1:hqwkgyIinND0mEev00jJYCxPNVRVXFQeu1XKlok6oO0=
 github.com/konsorten/go-windows-terminal-sequences v1.0.1/go.mod h1:T0+1ngSBFLxvqU3pZ+m/2kptfBszLMUkC4ZK/EgS/cQ=
@@ -610,10 +610,6 @@ github.com/maxatome/go-testdeep v1.14.0 h1:rRlLv1+kI8eOI3OaBXZwb3O7xY3exRzdW5QyX
 github.com/maxatome/go-testdeep v1.14.0/go.mod h1:lPZc/HAcJMP92l7yI6TRz1aZN5URwUBUAfUNvrclaNM=
 github.com/meshery/meshery-operator v1.0.3 h1:s9dzHCTF/5c/S6zZlZwyooC6tMZ7QCP9t5rC0VlX6fU=
 github.com/meshery/meshery-operator v1.0.3/go.mod h1:sDYNJgmh45QcTanIuwDcQM8BW+gsswZ120CwSiqpT2Q=
-github.com/meshery/meshkit v1.0.33 h1:zwwRSB/1cPi+XUhe9VW03p7hnM8K9x6ESlJpn8oMCWs=
-github.com/meshery/meshkit v1.0.33/go.mod h1:5iiKecZtIzLifHjScn0byndOCvX3PlZhTlbuL2ODGB4=
-github.com/meshery/meshkit v1.0.34 h1:/zwJDJ7VdEPl/QGIrJZHxeUeOaGnz9PL71tXqDUixtw=
-github.com/meshery/meshkit v1.0.34/go.mod h1:2rQhDwcf5UK0mVw6FAFGGYPT/AG8BkJ8gt8jeeI/rmE=
 github.com/meshery/meshkit v1.0.35-0.20261231025055-9cba46c61729 h1:nWwIHO/auVBUPstOYXznMKK2zUUxR4Mr2aXluZXN8fY=
 github.com/meshery/meshkit v1.0.35-0.20261231025055-9cba46c61729/go.mod h1:2rQhDwcf5UK0mVw6FAFGGYPT/AG8BkJ8gt8jeeI/rmE=
 github.com/meshery/meshsync v1.0.3 h1:kgZ5HqjrRupRoOFQSjl3V6FpJ2K1cEkLrN8mxV6QV6M=
